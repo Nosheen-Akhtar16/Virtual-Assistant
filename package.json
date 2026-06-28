@@ -2,22 +2,33 @@
   "name": "backend",
   "version": "1.0.0",
   "description": "",
+  "homepage": "https://github.com/Nosheen-Akhtar16/Virtual-Assistant#readme",
+  "bugs": {
+    "url": "https://github.com/Nosheen-Akhtar16/Virtual-Assistant/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nosheen-Akhtar16/Virtual-Assistant.git"
+  },
   "license": "ISC",
   "author": "Nosheen Akhtar",
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon server.js"
+    "dev": "nodemon server.js",
+    "start": "node server.js"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "cloudinary": "^2.10.0",
     "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.7.2",
     "multer": "^2.2.0",
     "nodemon": "^3.1.14"
-  }
+  },
+  "devDependencies": {}
 }
